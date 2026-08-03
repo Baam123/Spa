@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lá Thơm - Gội Đầu Dưỡng Sinh</title>
+  <meta name="description"
+    content="Lá Thơm Spa - Gội đầu dưỡng sinh thảo mộc, massage body đá nóng, chăm sóc da mặt tại TP. Hồ Chí Minh. Đặt lịch nhanh, xác nhận trong 30 phút." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link href="./img/logo.webp" rel="icon" type="image/x-icon" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <i class="fa-solid fa-seedling nav__logo-icon"></i>
+      <span class="nav__logo-text">Lá Thơm</span>
+    </div>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#dich-vu">Dịch Vụ</a></li>
+      <li><a href="#quy-trinh">Quy Trình</a></li>
+      <li><a href="#bang-gia">Bảng Giá</a></li>
+      <li><a href="#cam-nhan">Cảm Nhận</a></li>
+      <li><a href="#dat-lich" class="nav__cta">Đặt Lịch</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="hero" id="home">
+    <canvas class="hero__canvas" id="leafCanvas"></canvas>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Dưỡng sinh - Tịnh tâm - Cân bằng</p>
+      <h1 class="hero__title">
+        Gội Đầu<br />
+        <em>Dưỡng Sinh</em>
+      </h1>
+      <p class="hero__subtitle">
+        Liệu pháp thảo mộc cổ truyền kết hợp bấm huyệt đầu,<br />
+        mang lại giấc ngủ sâu và tinh thần thư thái tuyệt đối.
+      </p>
+      <div class="hero__actions">
+        <a href="#dat-lich" class="btn btn--primary">Đặt Lịch Ngay</a>
+        <a href="#dich-vu" class="btn btn--ghost">Xem Dịch Vụ</a>
+      </div>
+    </div>
+    <div class="hero__badge">
+      <div class="hero__badge-inner">
+        <span>+10 năm</span>
+        <small>Kinh nghiệm</small>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Khám phá</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <section class="highlights">
+    <div class="highlights__grid">
+      <div class="highlight-item">
+        <span class="highlight-item__number" data-target="2000" data-suffix="+">2000+</span>
+        <span class="highlight-item__label">Khách hàng tin tưởng</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-item__number" data-target="100" data-suffix="%">100%</span>
+        <span class="highlight-item__label">Thảo mộc thiên nhiên</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-item__number" data-target="7" data-suffix=" dịch vụ">7 dịch vụ</span>
+        <span class="highlight-item__label">Liệu trình chuyên biệt</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-item__number" data-target="4.9" data-suffix="★" data-decimal="1">4.9★</span>
+        <span class="highlight-item__label">Đánh giá khách hàng</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dịch Vụ -->
+  <section class="services" id="dich-vu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Thư giãn toàn diện</p>
+        <h2 class="section-title">Dịch Vụ Của Chúng Tôi</h2>
+        <p class="section-desc">Mỗi liệu trình được thiết kế riêng theo thể trạng và nhu cầu, kết hợp thảo mộc thiên
+          nhiên và kỹ thuật dưỡng sinh cổ truyền.</p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service-card service-card--featured">
+          <div class="service-card__tag">Best Seller</div>
+          <div class="service-card__icon"><i class="fa-solid fa-spa"></i></div>
+          <h3>Gội Dưỡng Sinh Chuyên Sâu<br>Cho Giấc Ngủ Ngon</h3>
+          <p>20 bước dưỡng sinh toàn diện: ngâm chân, cạo ngọc, massage mặt Gua Sha, gội thảo dược Lá Thơm, chườm nóng
+            mắt… Mang lại giấc ngủ sâu tuyệt vời.</p>
+          <div class="service-card__meta">
+            <span class="service-card__time"><i class="fa-regular fa-clock"></i> 65 phút</span>
+            <span class="service-card__price">149K</span>
+          </div>
+          <a href="#dat-lich" class="btn btn--primary btn--sm">Đặt Lịch</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3>Gội Dưỡng Sinh Thư Giãn</h3>
+          <p>14 bước thư giãn nhẹ nhàng: ngâm chân, khai huyệt, gội đầu thảo mộc, massage đầu nước Lá Thơm, chườm nóng
+            mắt và massage giảm tê bì tay.</p>
+          <div class="service-card__meta">
+            <span class="service-card__time"><i class="fa-regular fa-clock"></i> 40 phút</span>
+            <span class="service-card__price">69K</span>
+          </div>
+          <a href="#dat-lich" class="btn btn--outline btn--sm">Đặt Lịch</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Gội Nhanh Cho Nàng Bận Rộn</h3>
+          <p>8 bước nhanh gọn trong 30 phút: ngâm chân, cạo ngọc, gội đầu thảo mộc, ủ tóc Fanola. Phù hợp cho khách bận
+            rộn muốn thư giãn nhanh.</p>
+          <div class="service-card__meta">
+            <span class="service-card__time"><i class="fa-regular fa-clock"></i> 30 phút</span>
+            <span class="service-card__price">39K</span>
+          </div>
+          <a href="#dat-lich" class="btn btn--outline btn--sm">Đặt Lịch</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-hand-dots"></i></div>
+          <h3>Massage Body Tinh Dầu Đá Nóng</h3>
+          <p>Thư giãn giảm nhức mỏi toàn cơ thể bằng tinh dầu kết hợp đá nóng. Lưu thông khí huyết, giải phóng căng cơ
+            vùng lưng, vai, cổ, tay và chân.</p>
+          <div class="service-card__meta">
+            <span class="service-card__time"><i class="fa-regular fa-clock"></i> 70-100 phút</span>
+            <span class="service-card__price">259K - 349K</span>
+          </div>
+          <a href="#dat-lich" class="btn btn--outline btn--sm">Đặt Lịch</a>
+        </div>
+
+        <div class="service-card service-card--special">
+          <div class="service-card__tag">Best Seller</div>
+          <div class="service-card__icon"><i class="fa-solid fa-gem"></i></div>
+          <h3>Combo 2in1: Massage Body Đá Nóng + Gội Dưỡng Sinh</h3>
+          <p>Kết hợp massage thư giãn body bằng tinh dầu đá nóng và gội dưỡng sinh chuyên sâu 20 bước. Trải nghiệm spa
+            hoàn chỉnh nhất.</p>
+          <div class="service-card__meta">
+            <span class="service-card__time"><i class="fa-regular fa-clock"></i> 120 phút</span>
+            <span class="service-card__price">349K</span>
+          </div>
+          <a href="#dat-lich" class="btn btn--gold btn--sm">Đặt Lịch Combo</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-fan"></i></div>
+          <h3>Chăm Sóc Da Mặt & Mặt Nạ</h3>
+          <p>Rửa mặt massage thư giãn, tẩy tế bào chết mặt nạ Lá Neem, Gua Sha trị nhức đầu nâng cơ, mặt nạ ngũ hoa, trà
+            xanh, cám gạo dưỡng trắng.</p>
+          <div class="service-card__meta">
+            <span class="service-card__time"><i class="fa-regular fa-clock"></i> 30-60 phút</span>
+            <span class="service-card__price">29K - 199K</span>
+          </div>
+          <a href="#dat-lich" class="btn btn--outline btn--sm">Đặt Lịch</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Quy Trình -->
+  <section class="process" id="quy-trinh">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <p class="section-eyebrow section-eyebrow--light">Quy trình chuẩn</p>
+        <h2 class="section-title section-title--light">Gội Dưỡng Sinh Chuyên Sâu<br>Cho Giấc Ngủ Ngon</h2>
+        <p class="section-desc" style="color:rgba(255,255,255,0.6);font-size:0.9rem">(65 phút - không bao gồm thời gian
+          sấy tóc)</p>
+      </div>
+      <div class="process__steps">
+
+        <div class="process-step">
+          <div class="process-step__circle"><span>B1-4</span></div>
+          <div class="process-step__content">
+            <h4>Khởi Động Dưỡng Sinh</h4>
+            <p>Ngâm chân thư giãn → Chườm túi thảo dược giữ ấm bụng và chân → Khai huyệt vùng đầu giải tỏa căng thẳng →
+              Cạo ngọc khai thông kinh lạc cải thiện tuần hoàn máu.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__circle"><span>B5-6</span></div>
+          <div class="process-step__content">
+            <h4>Massage Cổ Vai Gáy & Tẩy Trang</h4>
+            <p><strong>Massage thư giãn cổ vai gáy ngửa bằng tinh dầu</strong> → Tẩy trang với nước tẩy trang Cocoon.
+            </p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__circle"><span>B7-9</span></div>
+          <div class="process-step__content">
+            <h4>Chăm Sóc Da Mặt</h4>
+            <p><strong>Massage mặt nâng cơ thon gọn với đá Gua Sha</strong> → <strong>Rửa mặt bằng sữa rửa mặt
+                Cocoon</strong> → Cân bằng da với toner Cocoon.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__circle"><span>B10-12</span></div>
+          <div class="process-step__content">
+            <h4>Đắp Mặt Nạ & Gội Đầu</h4>
+            <p><strong>Đắp mặt nạ ngũ hoa</strong> → <strong>Tẩy tế bào chết da đầu</strong> → Gội đầu 2 lần với dầu gội
+              phù hợp cho từng loại tóc.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__circle"><span>B13-15</span></div>
+          <div class="process-step__content">
+            <h4>Massage Đầu Thảo Dược</h4>
+            <p><strong>Massage rửa bọt tai</strong> → <strong>Massage đầu kích thích mọc tóc bằng nước thảo dược Lá
+                Thơm</strong> → <strong>Kéo khăn thư giãn</strong>.</p>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="process-step__circle"><span>B16-20</span></div>
+          <div class="process-step__content">
+            <h4>Hoàn Thiện & Thư Giãn Sâu</h4>
+            <p>Ủ tóc Fanola phục hồi tóc → <strong>Chườm nóng thảo dược thư giãn vùng mắt</strong> → <strong>Massage
+                giảm tê bì tay</strong> → Xả sạch tóc → Sấy khô và xịt dưỡng bưởi kích mọc tóc.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bảng Giá -->
+  <section class="pricing" id="bang-gia">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Minh bạch - Rõ ràng</p>
+        <h2 class="section-title">Bảng Giá Dịch Vụ</h2>
+        <p class="section-desc">Đặt combo tiết kiệm hơn từ 10-20%. Các dịch vụ add-on có thể kết hợp linh hoạt.</p>
+      </div>
+      <div class="pricing__grid">
+
+        <div class="pricing-table">
+          <div class="pricing-table__head"><i class="fa-solid fa-spa"></i> Gội Dưỡng Sinh</div>
+          <div class="pricing-table__body">
+            <div class="pricing-row pricing-row--highlight">
+              <span>Gội Dưỡng Sinh Chuyên Sâu (Best Seller)</span>
+              <span>65 phút - <strong>149K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 4 liệu trình</span><span>65 phút - <strong>125K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 10 liệu trình</span><span>65 phút - <strong>149K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--highlight">
+              <span>Gội Dưỡng Sinh Thư Giãn</span>
+              <span>40 phút - <strong>69K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--highlight">
+              <span>Gội Nhanh Cho Nàng Bận Rộn</span>
+              <span>30 phút - <strong>39K</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-table">
+          <div class="pricing-table__head"><i class="fa-solid fa-hand-dots"></i> Massage Body Đá Nóng</div>
+          <div class="pricing-table__body">
+            <div class="pricing-row pricing-row--highlight">
+              <span>Massage Body Tinh Dầu + Đá Nóng 70 phút (Best Seller)</span>
+              <span><strong>259K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 4 liệu trình</span><span><strong>235K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 10 liệu trình</span><span><strong>259K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--highlight">
+              <span>Massage Body Tinh Dầu + Đá Nóng 100 phút</span>
+              <span><strong>349K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 4 liệu trình</span><span><strong>300K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 10 liệu trình</span><span><strong>349K</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-table">
+          <div class="pricing-table__head"><i class="fa-solid fa-gem"></i> Combo 2in1</div>
+          <div class="pricing-table__body">
+            <div class="pricing-row pricing-row--highlight">
+              <span>Massage Body Đá Nóng + Gội Dưỡng Sinh CS (Best Seller)</span>
+              <span>120 phút - <strong>349K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 4 liệu trình</span><span><strong>300K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--sub">
+              <span>↳ Combo 10 liệu trình</span><span><strong>349K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--highlight">
+              <span>Massage Nhức Mỏi Cổ Vai Gáy Đá Nóng + Gội DS CS</span>
+              <span>80 phút - <strong>239K</strong></span>
+            </div>
+            <div class="pricing-row pricing-row--highlight">
+              <span>Massage Nhức Mỏi Thắt Lưng Đá Nóng + Gội DS CS</span>
+              <span>90 phút - <strong>259K</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-table">
+          <div class="pricing-table__head"><i class="fa-solid fa-plus"></i> Add-on Dịch Vụ</div>
+          <div class="pricing-table__body">
+            <div class="pricing-row">
+              <span>Dầu gội trị Gàu / Rụng / Tím cho tóc tẩy</span><span><strong>29K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Tẩy tế bào chết da đầu và tóc</span><span><strong>29K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Ủ tóc Collagen dưỡng tóc mềm mượt</span><span><strong>49K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Ủ tóc Tsubaki phục hồi sợi tóc khô xơ, hư tổn</span><span><strong>49K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Rửa mặt + Massage thư giãn</span><span><strong>29K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Tẩy tế bào chết da mặt + Mặt nạ Lá Neem</span><span><strong>39K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Mặt nạ ngũ hoa / trà xanh / cám gạo</span><span><strong>29K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Massage giảm thâm vùng mắt (thanh lăn ngải cứu)</span><span>30 phút - <strong>129K</strong></span>
+            </div>
+            <div class="pricing-row">
+              <span>Massage mặt + đầu Gua Sha trị nhức đầu, nâng cơ</span><span>60 phút - <strong>199K</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feedback -->
+  <section class="testimonials" id="cam-nhan">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Khách hàng nói gì</p>
+        <h2 class="section-title">Cảm Nhận Thực Tế</h2>
+      </div>
+      <div class="testimonials__track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Lần đầu đến mình không kỳ vọng nhiều, nhưng sau buổi gội chuyên sâu 65 phút, ngủ ngon hơn hẳn. Quy trình
+            20 bước rất bài bản, hương thảo mộc còn lưu lại rất lâu!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">LL</div>
+            <div>
+              <strong>Linh Linh</strong>
+              <small>Designer, Q.1</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Mình bị đau đầu kinh niên, bước massage đầu bằng nước thảo dược thư giãn ở đây thật sự
+            hiệu quả. Chuyên viên tay nghề rất cao!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">TH</div>
+            <div>
+              <strong>Thanh Hương</strong>
+              <small>Kế toán, Bình Thạnh</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Combo 2in1 massage body đá nóng + gội dưỡng sinh 120 phút xứng đáng từng đồng. Đây là nơi mình sẽ đến mỗi
+            cuối tuần để nạp lại năng lượng."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">PT</div>
+            <div>
+              <strong>Phương Thảo</strong>
+              <small>Chủ doanh nghiệp, Q.3</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p>"Chỉ 39K cho gói gội nhanh 30 phút mà chất lượng không thua gì chỗ khác đắt tiền hơn. Bước cạo ngọc và
+            chườm túi thảo dược rất thú vị và tốt cho sức khỏe."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">NA</div>
+            <div>
+              <strong>Ngọc Anh</strong>
+              <small>Giáo viên, Gò Vấp</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- <div class="testimonials__dots" id="testimonialDots"></div> -->
+    </div>
+  </section>
+
+  <!-- Đặt Lịch -->
+  <section class="booking" id="dat-lich">
+    <div class="container">
+      <div class="booking__inner">
+        <div class="booking__info">
+          <p class="section-eyebrow section-eyebrow--light">Bắt đầu hành trình thư giãn</p>
+          <h2 class="section-title section-title--light">Đặt Lịch Hẹn</h2>
+          <p class="booking__desc">Chúng tôi sẽ xác nhận lịch trong vòng 30 phút.<br> Quý khách có thể đến sớm 5 phút để
+            thưởng thức trà chào
+            đón.</p>
+          <div class="booking__contact">
+            <a href="tel:0901234567" class="booking__contact-item">
+              <i class="fa-solid fa-phone"></i> 090 123 4567
+            </a>
+            <a href="https://zalo.me/0901234567" class="booking__contact-item">
+              <i class="fa-solid fa-comment-dots"></i> Zalo: Lá Thơm Spa
+            </a>
+            <div class="booking__contact-item">
+              <i class="fa-solid fa-location-dot"></i> TP. Hồ Chí Minh
+            </div>
+            <div class="booking__contact-item">
+              <i class="fa-regular fa-clock"></i> 8:00 - 21:00 mỗi ngày
+            </div>
+          </div>
+        </div>
+        <div class="booking__form-wrap">
+          <form class="booking__form" id="bookingForm" novalidate>
+            <div class="form-group">
+              <label for="name">Họ và tên *</label>
+              <input type="text" id="name" name="name" placeholder="Nguyễn Thị A" required />
+              <span class="form-error" id="nameError" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Số điện thoại *</label>
+              <input type="tel" id="phone" name="phone" placeholder="0901 234 567" required />
+              <span class="form-error" id="phoneError" aria-live="polite"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Ngày *</label>
+                <input type="date" id="date" name="date" required />
+                <span class="form-error" id="dateError" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="time">Giờ *</label>
+                <select id="time" name="time" required>
+                  <option value="">Chọn giờ</option>
+                  <option value="08:00">08:00</option>
+                  <option value="09:00">09:00</option>
+                  <option value="10:00">10:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="19:00">19:00</option>
+                  <option value="20:00">20:00</option>
+                </select>
+                <span class="form-error" id="timeError" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Dịch vụ</label>
+              <select id="service" name="service">
+                <option value="">Chọn dịch vụ</option>
+                <optgroup label="— Gội Dưỡng Sinh —">
+                  <option value="goi-chuyen-sau">Gội Dưỡng Sinh Chuyên Sâu - 65 phút - 149K</option>
+                  <option value="goi-thu-gian">Gội Dưỡng Sinh Thư Giãn - 40 phút - 69K</option>
+                  <option value="goi-nhanh">Gội Nhanh Cho Nàng Bận Rộn - 30 phút - 39K</option>
+                </optgroup>
+                <optgroup label="— Massage Body Đá Nóng —">
+                  <option value="massage-70">Massage Body Tinh Dầu + Đá Nóng - 70 phút - 259K</option>
+                  <option value="massage-100">Massage Body Tinh Dầu + Đá Nóng - 100 phút - 349K</option>
+                </optgroup>
+                <optgroup label="— Combo 2in1 —">
+                  <option value="combo-body-goi">Combo: Massage Body Đá Nóng + Gội DS - 120 phút - 349K</option>
+                  <option value="combo-co-goi">Combo: Massage Cổ Vai Gáy + Gội DS - 80 phút - 239K</option>
+                  <option value="combo-lung-goi">Combo: Massage Thắt Lưng + Gội DS - 90 phút - 259K</option>
+                </optgroup>
+                <optgroup label="— Chăm Sóc Da Mặt —">
+                  <option value="gua-sha">Massage Mặt + Đầu Gua Sha - 60 phút - 199K</option>
+                  <option value="massage-mat">Massage Giảm Thâm Vùng Mắt - 30 phút - 129K</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="note">Ghi chú</label>
+              <textarea id="note" name="note" placeholder="Yêu cầu đặc biệt, dị ứng thành phần..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              Xác Nhận Đặt Lịch
+            </button>
+          </form>
+          <div class="booking__success" id="bookingSuccess" hidden aria-live="polite">
+            <div class="booking__success-icon"><i class="fa-solid fa-check"></i></div>
+            <h3>Đặt Lịch Thành Công!</h3>
+            <p>Chúng tôi sẽ gọi xác nhận trong vòng 30 phút.<br />Hẹn gặp bạn tại Lá Thơm!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <i class="fa-solid fa-seedling nav__logo-icon"></i>
+            <span>Lá Thơm</span>
+          </div>
+          <p>Mang thiên nhiên vào từng sợi tóc, mang bình yên vào từng tâm hồn.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h5>Dịch Vụ</h5>
+          <ul>
+            <li><a href="#dich-vu">Gội Dưỡng Sinh Chuyên Sâu</a></li>
+            <li><a href="#dich-vu">Gội Dưỡng Sinh Thư Giãn</a></li>
+            <li><a href="#dich-vu">Massage Body Đá Nóng</a></li>
+            <li><a href="#dich-vu">Combo 2in1</a></li>
+            <li><a href="#dich-vu">Chăm Sóc Da Mặt</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Liên Hệ</h5>
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i> TP. Hồ Chí Minh</li>
+            <li><i class="fa-solid fa-phone"></i> 090 123 4567</li>
+            <li><i class="fa-regular fa-envelope"></i> lathomspa@gmail.com</li>
+            <li><i class="fa-regular fa-clock"></i> 8:00 - 21:00 mỗi ngày</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Bảng Giá</h5>
+          <ul>
+            <li><a href="#bang-gia">Gội từ 39K</a></li>
+            <li><a href="#bang-gia">Massage Body từ 259K</a></li>
+            <li><a href="#bang-gia">Combo 2in1 từ 239K</a></li>
+            <li><a href="#bang-gia">Add-on từ 29K</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Lá Thơm Spa. Made with <i class="fa-solid fa-heart" style="color:#e05252"></i> by QuyCo.</p>
+        <p>Thiết kế với <i class="fa-solid fa-seedling" style="color:var(--color-gold)"></i> cho sức khỏe của bạn.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/leaves.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/testimonials.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/animations.js"></script>
+
+</body>
+
+</html>
